@@ -8,7 +8,7 @@ Try Okteto for free for 30 days, no credit card required. [Start your 30-day tri
 
 ## Github Action for Building your Containers in Okteto
 
-You can use this action to build images from an [Okteto Manifest](https://www.okteto.com/docs/reference/manifest/).
+You can use this action to build images from an [Okteto Manifest](https://www.okteto.com/docs/reference/okteto-manifest/).
 
 ## Inputs
 
